@@ -8,7 +8,7 @@ Public privacy policies and formal documents for apps published by khiruk.
 
 ## URL pattern
 
-https://khiruk.github.io/policies/<app>/privacy-policy.txt
+https://khiruk.github.io/policies/<...name...>/privacy-policy.txt
 
 ## Adding a new app
 

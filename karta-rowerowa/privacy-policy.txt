@@ -1,0 +1,19 @@
+Polityka prywatności — Karta Rowerowa
+
+Ostatnia aktualizacja: 2026-12-07.
+
+Działanie i dane
+Pytania i ilustracje są dołączone do aplikacji; nauka działa offline. Nie ma kont użytkowników, reklam, zewnętrznej analityki ani serwera aplikacji. Aplikacja nie przesyła danych przez sieć. Wydanie aplikacji nie ma uprawnienia do internetu.
+
+Aplikacja nie zbiera danych osobowych ani danych wrażliwych, w tym danych dzieci, i nie udostępnia ich innym podmiotom. Nie korzysta z lokalizacji, kontaktów, aparatu, mikrofonu ani identyfikatorów osobowych.
+
+Zapis i usuwanie
+Tylko bieżący postęp nauki i wyniki są zapisywane lokalnie, w prywatnym katalogu aplikacji: kolejność pytań i opcji odpowiedzi, wybrane odpowiedzi, ich poprawność i miejsce przerwania nauki. Służą wznowieniu nauki i pokazaniu wyników. Ta sama zainstalowana wersja i numer wydania zachowują ten zapis między uruchomieniami. Rozpoczęcie od nowa lub zainstalowanie innej wersji albo innego numeru wydania usuwa poprzedni postęp i wyniki, także gdy pytania się nie zmieniły. Nie ma historii prób ani kopii starej treści.
+
+Możesz wyczyścić dane aplikacji w ustawieniach Androida lub ją odinstalować. Usuwanie lokalnych danych zależy od systemu. Android i Google Play mogą tworzyć kopie zapasowe i przetwarzać dane techniczne według własnych zasad; to odrębne od udostępniania danych przez aplikację. Usunięcie aplikacji nie oznacza usunięcia kopii systemowych.
+
+Twoja odpowiedzialność
+Odpowiadasz za swoje dane, urządzenie, kopie zapasowe i działania podczas korzystania z aplikacji. Aplikacja jest pomocą edukacyjną, nie oficjalnym źródłem prawa.
+
+Kontakt i zmiany
+Pytania o prywatność: dane kontaktowe wydawcy na karcie aplikacji w Google Play. Ten tekst towarzyszy tej wersji aplikacji.

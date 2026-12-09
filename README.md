@@ -1,6 +1,6 @@
 # Policies
 
-Public privacy policies and formal documents for apps published by khiruk.
+Privacy policies and formal documents for apps.
 
 ## Apps
 
